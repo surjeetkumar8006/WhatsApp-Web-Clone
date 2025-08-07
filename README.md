@@ -93,3 +93,17 @@ You can run this application either using Docker or traditional npm setup.
    ```
 
 8. Open your web browser and visit http://localhost:3000 to access the application.
+
+
+<img width="1576" height="851" alt="image" src="https://github.com/user-attachments/assets/75760338-e7fd-4da7-abc0-f5fb57367506" />
+
+
+<img width="1582" height="847" alt="image" src="https://github.com/user-attachments/assets/77c3688d-075c-4669-a01e-72a6b6772fdf" />
+
+<img width="1522" height="865" alt="image" src="https://github.com/user-attachments/assets/8d441fd6-e61c-4411-985c-e2c643954d1d" />
+
+<img width="1522" height="865" alt="image" src="https://github.com/user-attachments/assets/679476b7-2d71-4cdc-9d9f-1ebf2c748836" />
+
+
+
+
